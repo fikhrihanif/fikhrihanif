@@ -125,14 +125,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fikhrihanif&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=38bdf8&icon_color=60a5fa&text_color=e2e8f0&border_color=1e3a8a&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=fikhrihanif&show_icons=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=1d4ed8&icon_color=2563eb&text_color=0f172a&border_color=dbeafe&border_radius=10" />
-    <img height="175" alt="Fikhri Hanif GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fikhrihanif&show_icons=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=1d4ed8&icon_color=2563eb&text_color=0f172a&border_color=dbeafe&border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fikhrihanif/fikhrihanif/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fikhrihanif/fikhrihanif/output/stats-light.svg" />
+    <img height="175" alt="Fikhri Hanif GitHub Stats" src="https://raw.githubusercontent.com/fikhrihanif/fikhrihanif/output/stats-light.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=fikhrihanif&layout=compact&langs_count=8&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e3a8a&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=fikhrihanif&layout=compact&langs_count=8&bg_color=ffffff&title_color=1d4ed8&text_color=0f172a&border_color=dbeafe&border_radius=10" />
-    <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fikhrihanif&layout=compact&langs_count=8&bg_color=ffffff&title_color=1d4ed8&text_color=0f172a&border_color=dbeafe&border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fikhrihanif/fikhrihanif/output/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fikhrihanif/fikhrihanif/output/top-langs-light.svg" />
+    <img height="175" alt="Top Languages" src="https://raw.githubusercontent.com/fikhrihanif/fikhrihanif/output/top-langs-light.svg" />
   </picture>
 </p>
 
