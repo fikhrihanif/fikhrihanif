@@ -28,14 +28,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=2563eb&color_dots=eff6ff,bfdbfe,60a5fa,2563eb,1e3a8a
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=38bdf8&color_dots=161b22,0c2d6b,1d4ed8,3b82f6,93c5fd
+            dist/github-snake.svg?color_snake=4f46e5&color_dots=f1f5f9,e0e7ff,a5b4fc,6366f1,4338ca
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=818cf8&color_dots=161b22,1e1b4b,3730a3,6366f1,a5b4fc
 
       - name: Generate GitHub Stats (Light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=ffffff&title_color=1d4ed8&icon_color=2563eb&text_color=0f172a&border_color=dbeafe&border_radius=10
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=ffffff&title_color=4f46e5&icon_color=0d9488&text_color=0f172a&border_color=e2e8f0&border_radius=14
           path: dist/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -43,7 +43,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=38bdf8&icon_color=60a5fa&text_color=e2e8f0&border_color=1e3a8a&border_radius=10
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=e2e8f0&border_color=1e293b&border_radius=14
           path: dist/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -51,7 +51,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=ffffff&title_color=1d4ed8&text_color=0f172a&border_color=dbeafe&border_radius=10
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=ffffff&title_color=4f46e5&text_color=0f172a&border_color=e2e8f0&border_radius=14
           path: dist/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -59,7 +59,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e3a8a&border_radius=10
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=0d1117&title_color=818cf8&text_color=e2e8f0&border_color=1e293b&border_radius=14
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
